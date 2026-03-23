@@ -12,7 +12,8 @@ public class Plate : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-
+        plateOn.gameObject.SetActive(true);
+        plateOff.gameObject.SetActive(false);
     }
 
     // Update is called once per frame
@@ -32,19 +33,6 @@ public class Plate : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        //if (collision.gameObject.CompareTag("Player"))
-        //{
-        //    //on = true;
-        //    if (on)
-        //    {
-        //        on = false;
-        //    }
-        //    else
-        //    {
-        //        on = true;
-        //    }
-        //}
-
         if (on)
         {
             on = false;
@@ -55,21 +43,13 @@ public class Plate : MonoBehaviour
         }
     }
 
+    private void OnTriggerStay2D(Collider2D collision)
+    {
+            on = true;
+    }
+
     private void OnTriggerExit2D(Collider2D collision)
     {
-        //if (collision.gameObject.CompareTag("Player"))
-        //{
-        //    //on = true;
-        //    if (!on)
-        //    {
-        //        on = true;
-        //    }
-        //    else
-        //    {
-        //        on = false;
-        //    }
-        //}
-
         if (!on)
         {
             on = true;

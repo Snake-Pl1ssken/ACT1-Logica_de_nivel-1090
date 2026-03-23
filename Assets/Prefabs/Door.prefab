@@ -14,7 +14,7 @@ GameObject:
   m_Layer: 0
   m_Name: Door
   m_TagString: Untagged
-  m_Icon: {fileID: 0}
+  m_Icon: {fileID: 3936346786652291628, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
@@ -48,6 +48,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   on: 0
   door: {fileID: 21440525839600335}
+  axis2Switch: -90
 --- !u!61 &3649468579571974463
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -13,7 +13,7 @@ public class Door : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-
+        door.gameObject.SetActive(true);
     }
 
     // Update is called once per frame
