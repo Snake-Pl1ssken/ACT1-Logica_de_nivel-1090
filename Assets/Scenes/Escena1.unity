@@ -171,6 +171,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -40
       objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -230
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: -40
+      objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
       value: B4
@@ -261,6 +269,7 @@ MonoBehaviour:
   - {fileID: 496311674}
   - {fileID: 1656710378}
   - {fileID: 1328575026}
+  switches1: {fileID: 0}
   indexSwitch: 0
   indexDoor: 0
 --- !u!4 &348189173
@@ -560,6 +569,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40.51
       objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -130
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
       value: B5
@@ -630,6 +647,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: -40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -230
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
       value: -40
       objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
@@ -1618,6 +1643,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40.51
       objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -130
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
       value: B8
@@ -1845,6 +1878,14 @@ PrefabInstance:
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -130
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
@@ -2311,6 +2352,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: -40
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -230
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
       value: -40
       objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
@@ -4890,6 +4939,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -40
       objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -230
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: -40
+      objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
       value: B2
@@ -5479,6 +5536,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -40
       objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -230
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: -40
+      objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
       value: B6
@@ -5909,11 +5974,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21
+      value: 21.16
       objectReference: {fileID: 0}
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -78.14
+      value: -78.01
       objectReference: {fileID: 0}
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5946,6 +6011,14 @@ PrefabInstance:
     - target: {fileID: 21440525839600335, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 40.51
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch
+      value: -130
+      objectReference: {fileID: 0}
+    - target: {fileID: 1816968811273307732, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
+      propertyPath: axis2Switch2
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 3002708647190571928, guid: f86060405079f6e43ae96ae259614dd9, type: 3}
       propertyPath: m_Name
