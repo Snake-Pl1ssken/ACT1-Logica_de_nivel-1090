@@ -34,23 +34,6 @@ public class Switch : MonoBehaviour
     private void OnCollisionEnter2D(Collision2D collision)
     {
 
-        //if (collision.gameObject.CompareTag("Player"))
-        //{
-        //    //on = true;
-        //    if (on)
-        //    {
-        //        on = false;
-        //    }
-        //    else
-        //    {
-        //        on = true;
-        //    }
-        //}
-        //else
-        //{
-        //    on = false;
-        //}
-
         if (on)
         {
             on = false;
@@ -60,15 +43,6 @@ public class Switch : MonoBehaviour
             on = true;
         }
 
-
-        //if (on)
-        //{
-        //    on = false;
-        //}
-        //else
-        //{
-        //    on = true;
-        //}
     }
 
     #region mayB

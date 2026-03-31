@@ -5,7 +5,6 @@ using UnityEngine;
 public class Item : MonoBehaviour
 {
     public bool on;
-    //public Collider2D collider; //mayb?
     public Transform item;
 
     // Start is called before the first frame update
@@ -31,7 +30,6 @@ public class Item : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            //on = true;
             if (on)
             {
                 on = false;

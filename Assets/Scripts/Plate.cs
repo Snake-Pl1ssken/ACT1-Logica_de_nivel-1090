@@ -5,7 +5,6 @@ using UnityEngine;
 public class Plate : MonoBehaviour
 {
     public bool on;
-    //public Collider2D collider; //mayb?
     public Transform plateOn;
     public Transform plateOff;
 

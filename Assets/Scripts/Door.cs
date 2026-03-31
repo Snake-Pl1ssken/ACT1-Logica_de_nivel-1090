@@ -20,15 +20,6 @@ public class Door : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        //if (Input.GetKeyDown(KeyCode.Space))
-        //{
-        //    door.DORotate(new Vector3(0, 0, axis2Switch), 0.5f);
-        //}
-
-        //if (Input.GetKeyDown(KeyCode.A))
-        //{
-        //    door.DORotate(new Vector3(0, 0, 0), 0.5f);
-        //}
 
         if (on)
         {
@@ -39,53 +30,6 @@ public class Door : MonoBehaviour
             door.DORotate(new Vector3(0, 0, axis2Switch2), 0.5f);
         }
     }
-
-    //private void OnTriggerEnter2D(Collider2D collision)
-    //{
-    //    if (collision.gameObject.CompareTag("Player"))
-    //    {
-    //        //on = true;
-    //        if (on)
-    //        {
-    //            //door.DORotate(new Vector3(0, 0, -90), 0.5f);
-    //            on = false;
-    //        }
-    //        else
-    //        {
-    //            //door.DORotate(new Vector3(0, 0, 0), 0.5f);
-    //            on = true;
-    //        }
-    //    }
-    //    else
-    //    {
-    //        //door.DORotate(new Vector3(0, 0, 0), 0.5f);
-    //        on = false;
-    //    }
-    //}
-
-    //private void OnTriggerExit2D(Collider2D collision)
-    //{
-    //    if (collision.gameObject.CompareTag("Player"))
-    //    {
-    //        //on = true;
-    //        if (!on)
-    //        {
-    //            //door.DORotate(new Vector3(0, 0, 90), 0.5f);
-    //            on = true;
-    //        }
-    //        else
-    //        {
-    //            //door.DORotate(new Vector3(0, 0, 0), 0.5f);
-    //            on = false;
-    //        }
-    //    }
-    //    else
-    //    {
-    //        //door.DORotate(new Vector3(0, 0, 0), 0.5f);
-    //        on = true;
-    //    }
-    //}
-
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
